@@ -26,7 +26,7 @@ function back() {
 }
 
 function offerUrl() {
-  const offer = new URL('https://www.divessencebeauty.com.br/ttk/');
+  const offer = new URL('https://www.divessencebeauty.com.br/');
   const params = new URLSearchParams(location.search);
   for (const [key, value] of params) {
     if (/^(utm_[a-z0-9_]+|rtkcid|rtkcmpid|rtkck|clickid|ttclid|fbclid|gclid|src)$/i.test(key)) {
