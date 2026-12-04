@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f7f7; color: #101828; font: 16px system-ui, -apple-system, "Segoe UI", sans-serif; }
+.quiz-header { background: #fff; }
+.header-inner { margin: auto; max-width: 880px; padding: 14px 24px 12px; }
+.logo { display: block; height: 46px; max-width: 190px; margin: 0 auto 12px; }
+.progress { height: 6px; border-radius: 999px; background: #eaecf0; }
+.quiz { max-width: 832px; margin: 36px auto; padding: 32px; background: #fff; border: 1px solid #e4e7ec; border-radius: 24px; box-shadow: 0 4px 16px rgb(16 24 40 / .05); }
+h1 { margin: 0 0 24px; font-size: clamp(25px, 4vw, 34px); line-height: 1.2; text-align: center; }
+.choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; max-width: 540px; margin: auto; }
+.choice { min-width: 0; overflow: hidden; border: 1px solid #d0d5dd; border-radius: 14px; background: #fff; color: inherit; text-align: center; text-decoration: none; box-shadow: 0 2px 8px rgb(16 24 40 / .04); transition: border-color .2s, box-shadow .2s, transform .2s; }
+.choice:hover, .choice:focus-visible { border-color: #2448d8; box-shadow: 0 0 0 2px #2448d8; outline: none; }
+.choice:active { transform: scale(.98); }
+.portrait { overflow: hidden; aspect-ratio: 1; margin: 8px; border-radius: 8px; background: #f2f4f7; }
+.portrait img { display: block; width: 100%; height: 100%; object-fit: cover; animation: portrait-move 5s ease-in-out 1 both; }
+.choice:nth-child(2) img { animation-delay: .18s; }
+.choice span { display: grid; place-items: center; min-height: 64px; padding: 10px; font-weight: 800; }
+@keyframes portrait-move { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.045); } }
+@media (max-width: 879px) { .quiz { margin-inline: 24px; } }
+@media (max-width: 640px) {
+  body { background: #fff; }
+  .header-inner { padding: 12px 16px; }
+  .logo { height: 39px; }
+  .quiz { margin: 0; padding: 20px 16px; border: 0; border-radius: 0; box-shadow: none; }
+  .choices { gap: 10px; }
+  .portrait { margin: 4px; }
+  .choice span { min-height: 56px; font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) { .portrait img { animation: none; } .choice { transition: none; } }
+
+progress.progress{display:block;width:100%;appearance:none;border:0;overflow:hidden}
+progress::-webkit-progress-bar{background:#EAECF0}
+progress::-webkit-progress-value{background:#2448D8}
+progress::-moz-progress-bar{background:#2448D8}
+.quiz{max-width:700px}
+h1{margin-bottom:12px}
+.subtitle,.footnote{text-align:center;color:#475467}
+.footnote{font-size:13px}
+.answers{display:grid;gap:10px;margin:22px 0}
+.age .answers{grid-template-columns:repeat(2,minmax(0,1fr))}
+.answer,.action,.back{font:inherit;cursor:pointer}
+.answer{background:#fff;color:#101828;border:1px solid #d0d5dd;border-radius:12px;padding:16px;text-align:left;font-weight:700}
+.answer:hover,.answer[aria-pressed=true]{border-color:#2448d8;background:#f1f4ff}
+.age .answer{text-align:center;min-height:68px}
+.action{display:block;background:#00517f;border:0;border-radius:8px;color:white;padding:15px;text-align:center;width:100%;text-decoration:none;font-weight:750;margin-top:20px}
+.action:disabled{opacity:.5;cursor:default}
+.back{margin:0 0 16px;padding:6px 0;border:0;background:transparent;color:#00517f}
+.content,.why{background:#f5f7fa;border-radius:14px;padding:14px 18px;margin-top:18px}
+.content p,.why p{margin:8px 0;line-height:1.5}
+.answer small{display:block;margin-top:4px;font-weight:400;color:#475467}
+.status{color:#00517f}
+@media(max-width:640px){.quiz{margin-inline:auto}}
+
+.age .answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.age .answer{display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:start;border:1px solid #d0d5dd;border-radius:14px;background:white;color:inherit;padding:6px 6px 12px;font:inherit;font-weight:750;cursor:pointer}
+.age .answer:hover,.age .answer:focus-visible{outline:2px solid #2448d8;outline-offset:1px}
+.age .answer img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.review-map{display:block;width:min(100%,540px);height:auto;margin:16px auto;background:linear-gradient(130deg,#f5faff,#eaf4fc);border-radius:16px}
+.analysis-meter{display:block;appearance:none;width:100%;height:10px;overflow:hidden;border:0;border-radius:999px;margin-top:24px}
+.analysis-meter::-webkit-progress-bar{background:#e5edf7}
+.analysis-meter::-webkit-progress-value{background:#2448d8;transition:width .45s ease}
+.status{min-height:3em;text-align:center;line-height:1.5;margin-top:24px}
+.scale-label{text-align:center}
+.profile-meter{height:12px;margin:14px 0 16px;border-radius:999px;background:linear-gradient(90deg,#8fd9ca,#83c5f7,#376ae1,#2448d8);position:relative}
+.profile-meter::after{content:"";position:absolute;left:65%;top:50%;width:18px;height:18px;border-radius:50%;border:3px solid #2448d8;background:#fff;transform:translate(-50%,-50%)}
+.profile-level{display:inline-block;background:#e3efff;color:#173c91;border-radius:999px;padding:6px 12px}
+.profile-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-block:16px}
+.profile-card{padding:12px;border:1px solid #e0e8f2;background:#fff;border-radius:12px;animation:enter-step .45s both}
+.profile-card:nth-child(2){animation-delay:.08s}.profile-card:nth-child(3){animation-delay:.16s}.profile-card:nth-child(4){animation-delay:.24s}
+.timeline{list-style:none;padding:0 0 0 14px;margin:18px 0;border-left:2px solid #bfcff1}
+.milestone{display:grid;grid-template-columns:74px 1fr;align-items:center;gap:12px;position:relative;margin-bottom:10px;padding:10px;background:white;border:1px solid #e4ebf5;border-radius:12px}
+.milestone::before{content:"";position:absolute;left:-22px;width:12px;height:12px;border:2px solid #fff;border-radius:50%;background:#2448d8}
+.milestone img{display:block;width:74px;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.milestone p{margin:4px 0 0}
+.quiz[data-stage]>*{animation:enter-step .3s ease-out both}
+@keyframes enter-step{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:520px){.age .answers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.quiz[data-stage]>*,.profile-card{animation:none}.analysis-meter::-webkit-progress-value{transition:none}}
