@@ -1,0 +1,133 @@
+
+.lf #conheca-o-divehair {
+  --dh-buy-blue: #1c609d;
+  --dh-buy-ink: #18232d;
+  --dh-buy-text: #465561;
+  --dh-buy-border: #d4d9db;
+  background: #f8f6f1;
+  color: var(--dh-buy-text);
+  font: 16px/1.65 Manrope, var(--dh-sans), Arial, sans-serif;
+  padding: 72px 0 56px;
+}
+#conheca-o-divehair .dh26-wrap { width: min(1200px, calc(100% - 72px)); margin-inline: auto; }
+#conheca-o-divehair .dh26-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 48px; align-items: start; }
+#conheca-o-divehair :is(.lf-left,.lf-info) { min-width: 0; width: auto; padding: 0; }
+#conheca-o-divehair .lf-gal { display: grid; grid-template-columns: 68px minmax(0,1fr); gap: 12px 15px; align-items: start; }
+#conheca-o-divehair .dh26-main {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1;
+  height: clamp(430px, 41vw, 580px);
+  overflow: hidden;
+  border-radius: 12px;
+  background: #e8edf1;
+}
+#conheca-o-divehair #lfMain { width: 100%; height: 100%; object-fit: cover; }
+#conheca-o-divehair #lfThumbs {
+  grid-column: 1;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 2px;
+  max-height: clamp(430px, 41vw, 580px);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+#conheca-o-divehair .dh26-thumb {
+  flex: none;
+  padding: 3px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  background: transparent;
+}
+#conheca-o-divehair .dh26-thumb[aria-pressed="true"] { border-color: var(--dh-buy-blue); background: #fff; }
+#conheca-o-divehair #lfThumbs img {
+  width: 100%; height: 65px; aspect-ratio: 1; object-fit: cover; border: 0; border-radius: 5px; opacity: 1; display: block;
+}
+#conheca-o-divehair .dh26-gallery-controls {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #f8f6f1;
+  border-radius: 3px;
+  color: #235074;
+  font-size: 11px;
+  white-space: nowrap;
+}
+#conheca-o-divehair .dh26-gallery-arrow {
+  display: grid; place-items: center; width: 36px; height: 36px; padding: 0; background: transparent; color: inherit; border: 0; cursor: pointer;
+}
+#conheca-o-divehair .dh26-gallery-arrow svg { width: 15px; fill: none; stroke: currentColor; stroke-width: 2; }
+#conheca-o-divehair .dh-hero-gallery-note { grid-column: 2; color: #54616a; font-size: 12px; margin: 0; }
+#conheca-o-divehair .lf-rating { margin: 0 0 5px; color: #37424d; font-size: 13px; }
+#conheca-o-divehair .lf-rating .stars { color: #216caf; font-size: 16px; }
+.lf #conheca-o-divehair .dh-hero-title {
+  max-width: none; margin: 0 0 9px; color: var(--dh-buy-ink);
+  font: 700 clamp(28px, 2.85vw, 44px)/1.14 Manrope, var(--dh-sans), Arial, sans-serif;
+  font-family: Manrope, var(--dh-sans), Arial, sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: -.052em !important;
+}
+#conheca-o-divehair .dh-hero-product {
+  display: inline-block; margin: 0 0 19px; padding: 4px 10px;
+  border-radius: 4px; background: #ebe8df; color: #233a4b; font-size: 12px; font-weight: 750;
+}
+#conheca-o-divehair .lf-para { margin: 0 0 19px; color: var(--dh-buy-text); font-size: inherit; line-height: 1.75; }
+#conheca-o-divehair .lf-benefits { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px 16px; margin: 0 0 23px; }
+#conheca-o-divehair .lf-benefits .it {
+  display: flex; align-items: start; gap: 8px; background: #fff; color: #23384a;
+  padding: 3px 6px; margin: 0; border: 0; border-radius: 2px; font-size: 13px; line-height: 1.35;
+}
+#conheca-o-divehair .lf-benefits__icon { color: #216caf; width: 16px; height: 16px; flex: none; }
+#conheca-o-divehair .lf-benefits__icon svg { width: 100%; height: 100%; }
+#conheca-o-divehair .dh26-offer {
+  margin: 0 0 20px; padding: 14px 16px; background: #142a3b; color: #fff;
+  border: 1px solid #294d67 !important; border-radius: 8px; box-shadow: none;
+}
+#conheca-o-divehair .dh26-offer :is(.bf-card__t,.bf-stock) { color: #fff; }
+#conheca-o-divehair .kt-safe span { color: #465561; }
+.lf #conheca-o-divehair .dh26-buy {
+  display: flex; justify-content: center; align-items: center; gap: 10px; width: 100%; min-height: 57px;
+  padding: 9px 12px; margin: 0; background: var(--dh-buy-blue); border: 0; border-radius: 9px;
+  color: #fff; cursor: pointer; font: 750 14px/1.25 Manrope, var(--dh-sans), Arial, sans-serif;
+}
+#conheca-o-divehair .dh26-buy svg { height: 17px; width: 17px; }
+#conheca-o-divehair :is(.kt-safe,.fcl-payments) { margin-block: 12px; }
+#conheca-o-divehair .lf-pdesc { margin: 6px 0 0 83px; border-top: 1px solid #dedbd4; }
+#conheca-o-divehair .dh26-detail { border-bottom: 1px solid #dedbd4; background: #fff; padding-inline: 10px; }
+#conheca-o-divehair .dh26-detail summary {
+  display: flex; align-items: center; gap: 10px; padding: 15px 2px; min-height: 55px;
+  cursor: pointer; list-style: none; color: #334c60; font-size: 14px; font-weight: 750;
+}
+#conheca-o-divehair .dh26-detail summary::-webkit-details-marker { display: none; }
+#conheca-o-divehair .dh26-detail summary::after { content: "+"; margin-left: auto; color: #225a88; font-size: 20px; font-weight: 400; }
+#conheca-o-divehair .dh26-detail[open] summary::after { content: "−"; }
+#conheca-o-divehair .dh26-detail .pd-ic { display: inline-grid; place-items: center; width: 19px; color: #216caf; }
+#conheca-o-divehair .dh26-detail .pd-ic svg { width: 18px; height: 18px; }
+#conheca-o-divehair .dh26-detail .pd-in { padding: 0 24px 14px 30px; color: var(--dh-buy-text); font-size: 14px; }
+#conheca-o-divehair .lf-testis-wrap { margin: 18px 0 0; }
+#conheca-o-divehair .lf-testi { border: 1px solid var(--dh-buy-border); background: #fff; border-radius: 8px; }
+#conheca-o-divehair .tsm-quote { color: var(--dh-buy-text); font-style: italic; }
+#conheca-o-divehair :focus-visible { outline: 2px solid #1c609d; outline-offset: 2px; }
+@media (max-width: 860px) {
+  .lf #conheca-o-divehair { padding-block: 34px 40px; font-size: 14px; }
+  #conheca-o-divehair .dh26-wrap { width: min(560px, calc(100% - 36px)); }
+  #conheca-o-divehair .dh26-grid { grid-template-columns: minmax(0,1fr); gap: 23px; }
+  #conheca-o-divehair .lf-left { display: contents; }
+  #conheca-o-divehair .lf-gal { grid-template-columns: minmax(0,1fr); gap: 10px; }
+  #conheca-o-divehair .dh26-main { grid-column: 1; height: auto; aspect-ratio: 1; border-radius: 9px; }
+  #conheca-o-divehair #lfThumbs { grid-column: 1; grid-row: 2; flex-direction: row; gap: 8px; }
+  #conheca-o-divehair #lfThumbs img { width: 47px; height: 47px; }
+  #conheca-o-divehair .dh-hero-gallery-note { grid-column: 1; }
+  #conheca-o-divehair .lf-pdesc { order: 2 !important; margin: 0; }
+  #conheca-o-divehair .lf-info { order: 3; }
+  #conheca-o-divehair .lf-benefits { gap: 8px; }
+}
+
+

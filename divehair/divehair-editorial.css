@@ -1,0 +1,410 @@
+
+.lf > :is(#ingredientes,#motivos,#comparativo,#lfJourney,#comprar,#perguntas-frequentes,#garantia,#resultados-clientes,#complete-o-seu-ritual) {
+  --dv-ink: #18232d;
+  --dv-text: #465561;
+  --dv-blue: #1c609d;
+  --dv-line: #d8e2e9;
+  --dv-paper: #f8f6f1;
+  padding-block: clamp(47px, 5.55vw, 80px);
+  scroll-margin-top: 18px;
+  font-family: Manrope, Arial, sans-serif;
+}
+.lf > :is(#ingredientes,#motivos,#comparativo,#lfJourney,#perguntas-frequentes,#resultados-clientes,#complete-o-seu-ritual) :is(h2,h3) {
+  color: var(--dv-ink);
+}
+.lf > :is(#ingredientes,#motivos,#comparativo,#lfJourney,#comprar,#perguntas-frequentes,#garantia,#resultados-clientes,#complete-o-seu-ritual) h2,
+.lf #garantia .box .content h3 {
+  font-family: Manrope, Arial, sans-serif !important;
+  font-size: clamp(29px, 3.15vw, 44px);
+  line-height: 1.16;
+  font-weight: 700 !important;
+  letter-spacing: -.048em !important;
+}
+.lf > :is(#ingredientes,#motivos,#comparativo,#lfJourney,#comprar,#perguntas-frequentes,#garantia,#resultados-clientes,#complete-o-seu-ritual)
+  > :is(.lf-wrap,.lf-ingredients-showcase__inner,.dh27-ritual__inner) {
+  width: min(1200px, calc(100% - 72px));
+  max-width: none;
+  padding: 0;
+  margin-inline: auto;
+}
+.lf > :is(#comparativo,#garantia,#resultados-clientes) .lp-cta {
+  min-height: 51px;
+  border-radius: 8px;
+  border-color: #1c609d !important;
+  box-shadow: none;
+  background: #1c609d !important;
+  color: #fff !important;
+  font: 750 14px/1.25 Manrope, Arial, sans-serif;
+  text-transform: none;
+}
+.lf > :is(#comparativo,#garantia,#resultados-clientes) .lp-cta::before { content: none; }
+.lf > :is(#comparativo,#garantia,#resultados-clientes) .lp-cta:hover { background: #174d7c !important; }
+.lf > :is(#comparativo,#garantia,#resultados-clientes) .kt-safe span { color: var(--dv-text); }
+.lf > :is(#ingredientes,#motivos,#comparativo,#lfJourney,#comprar,#perguntas-frequentes,#garantia,#resultados-clientes,#complete-o-seu-ritual) :is(a,button,input):focus-visible {
+  outline: 2px solid #2e79b7;
+  outline-offset: 3px;
+}
+
+/* Fórmula, motivos e comparação. */
+.lf #ingredientes { background: #fff; }
+#ingredientes h2 { margin: 0 0 10px; text-align: center; }
+#ingredientes .lf-ingredients-showcase__subtitle { margin: 0 auto clamp(24px,4vw,42px); text-align: center; color: var(--dv-text); }
+.lf #ingredientes .lf-ingredients-showcase__main {
+  display: grid; grid-template-columns: 1.08fr 1fr; gap: clamp(18px,3vw,36px); align-items: stretch;
+}
+.lf #ingredientes .lf-ingredients-showcase__grid { grid-column: 1; grid-row: 1; grid-template-columns: 1fr; gap: 10px; }
+.lf #ingredientes .lf-ingredients-showcase__bottle { grid-column: 2; grid-row: 1; min-width: 0; }
+.lf #ingredientes .lf-ingredients-showcase__bottle img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; }
+.lf #ingredientes .lf-ingredient-card {
+  display: flex; min-height: 94px; gap: 14px; padding: 12px 15px;
+  background: #fff; border: 1px solid var(--dv-line); border-radius: 8px; box-shadow: none;
+}
+.lf #ingredientes .lf-ingredient-card:first-child { background: var(--dv-paper); }
+#ingredientes .lf-ingredient-card__image { width: 65px; height: 65px; border-radius: 6px; }
+#ingredientes .lf-ingredient-card__copy h3 { color: #164f82; font-size: 17px; margin-bottom: 6px; }
+#ingredientes .lf-ingredient-card__copy p { color: var(--dv-text); }
+
+.lf #motivos { background: #eeece6; }
+#motivos h2 { margin: 0 auto clamp(24px,4vw,42px); text-align: center; }
+.lf #motivos .lf-rtrack { gap: 14px; padding-inline: 1px; }
+.lf #motivos .lf-rcard {
+  background: #fff; border: 1px solid #dedbd4; border-radius: 9px; box-shadow: none; overflow: hidden;
+}
+#motivos .lf-rimg { min-width: 0; background: #e9eef2; }
+#motivos .lf-rimg img { width: 100%; }
+#motivos .lf-rbody { padding: 15px; }
+#motivos .lf-rbody h3 { color: #254c69; font: 750 16px/1.35 Manrope, Arial, sans-serif; }
+#motivos .lf-rbadge { background: #edf4f9; color: #164f82; }
+.lf #motivos .lf-rarrow { background: #fff; color: #1c609d; border: 1px solid #d9d7d0; }
+@media (min-width: 900px) {
+  .lf #motivos .lf-rtrack { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); overflow: visible; }
+  .lf #motivos .lf-rcard { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1fr); align-items: center; width: auto; min-width: 0; }
+  #motivos .lf-rimg { height: 100%; aspect-ratio: 1.45; }
+  #motivos .lf-rimg img { height: 100%; object-fit: cover; }
+  #motivos .lf-rnav { display: none; }
+}
+
+.lf #comparativo { background: var(--dv-paper) !important; }
+.lf #comparativo > .lf-wrap { display: grid; grid-template-columns: minmax(0,.7fr) minmax(0,1.3fr); column-gap: clamp(22px,4vw,55px); align-items: center; }
+.lf #comparativo h2 { grid-column: 1; grid-row: 1; text-align: left; align-self: end; margin: 0 0 19px; }
+.lf #comparativo .cmp-grid { grid-column: 2; grid-row: 1 / 4; width: 100%; margin: 0; border: 1px solid #e2ded5; border-radius: 8px; box-shadow: none; }
+.lf #comparativo > .lf-wrap > .lp-cta { grid-column: 1; grid-row: 2; margin: 0; max-width: 300px; }
+.lf #comparativo .lp-safe { grid-column: 1; grid-row: 3; justify-content: flex-start; margin-top: 9px; }
+.lf #comparativo .cmp-grid .cmp-col-marca { background: #e3edf5 !important; }
+.lf #comparativo .cmp-grid .cmp-cel--marca { background: #e3edf5 !important; color: #1c609d !important; }
+#comparativo .cmp-grid .cmp-cel--marca .cmp-ic { color: #1c609d; }
+
+/* Evolução. */
+.lf #lfJourney { background: var(--dv-paper) !important; }
+.lf #lfJourney::before { content: none; }
+.lf #lfJourney .lf-jgrid { align-items: center; gap: clamp(24px,4vw,55px); }
+.lf #lfJourney h2 { color: var(--dv-ink); margin: 12px 0 0; }
+.lf #lfJourney .lf-jimg img { border-radius: 10px; }
+.lf #lfJourney .lf-jright::before { background: #8fb0ce; }
+.lf #lfJourney .lf-jhead {
+  background: #fff !important; color: var(--dv-text) !important;
+  border: 1px solid var(--dv-line); border-radius: 8px; box-shadow: none;
+}
+.lf #lfJourney .lf-jhead strong { color: #164f82 !important; }
+.lf #lfJourney .lf-jhead .lf-jarrow { border-color: #c2d7eb; color: #1c609d; }
+.lf #lfJourney .lf-jnode { background: var(--dv-paper); border-color: #b9d0e2; }
+
+/* Oferta escura com visual do kit e seleção do lado da compra. */
+.lf #comprar { color: #eef4f9; background: #111923 !important; }
+.lf #comprar .kt-head-sec h2 { color: #fff; }
+.lf #comprar .kt-head-sec { padding-bottom: 26px; }
+.lf #comprar .kt-head-sec :is(.bf-clock,.kt-scarcity,.kt-scarcity b) { color: #dbe5ed !important; }
+.lf #comprar .kt-scarcity .kt-alerta { color: #efce86; }
+.lf #comprar .kt-hint { text-align: left; justify-content: flex-start; color: #fff; margin: 0 0 10px; }
+#comprar.dv-offer-ready .dv-offer-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,.96fr); gap: clamp(22px,4vw,50px); align-items: start; }
+#comprar .dv-offer-controls { min-width: 0; }
+#comprar .dv-offer-visual { min-width: 0; border-radius: 10px; background: #1c2835; }
+#comprar .dv-offer-image .kt-img {
+  display: grid; place-items: center; min-height: clamp(250px,37vw,480px);
+  height: auto; padding: 28px; margin: 0; border-radius: inherit; background: transparent;
+}
+#comprar .dv-offer-image .kt-img > img { width: auto; max-width: 100%; height: clamp(220px,31vw,410px); object-fit: contain; }
+#comprar .dv-offer-image .dh-kit-six { width: min(88%,435px); }
+#comprar .dv-offer-image .dh-kit-six img { width: 100%; max-width: none; }
+#comprar .dv-offer-picker {
+  display: grid; gap: 9px; padding: 0; margin: 0 0 13px; border: 0; min-width: 0;
+}
+#comprar .dv-offer-picker[hidden], #comprar .dv-offer-visual[hidden],
+#comprar .dv-offer-image[hidden], .lf #comprar .kt-card[hidden] { display: none !important; }
+#comprar .dv-offer-row {
+  display: grid; grid-template-columns: 16px minmax(0,1fr) auto; align-items: center; gap: 10px;
+  padding: 11px 13px; min-height: 62px; color: #f8fbff; border: 1px solid #4b5e70;
+  border-radius: 7px; background: #202c38; cursor: pointer; font: 600 14px/1.35 Manrope, Arial, sans-serif;
+}
+#comprar .dv-offer-row:has(input:checked) { border-color: #84bee9; background: #243e53; box-shadow: inset 0 0 0 1px #84bee9; }
+#comprar .dv-offer-row input { width: 15px; height: 15px; margin: 0; accent-color: #70b3e7; }
+#comprar :is(.dv-offer-name,.dv-offer-total) > * { display: block; }
+#comprar .dv-offer-name small { font-size: 11px; color: #d8e8f4; }
+#comprar .dv-offer-total { text-align: right; white-space: nowrap; }
+#comprar .dv-offer-total s { font-size: 11px; color: #cfdee9; }
+.lf #comprar.dv-offer-ready .kt-grid { display: block; }
+.lf #comprar.dv-offer-ready .kt-card {
+  display: flex; flex-direction: column; align-items: stretch; position: relative; padding: 16px; margin: 0; gap: 10px;
+  color: #f0f6fb; background: #1b2734 !important; border: 1px solid #35495b !important; box-shadow: none !important;
+}
+.lf #comprar.dv-offer-ready .kt-card > .kt-img { display: none; }
+.lf #comprar.dv-offer-ready .kt-card > :is(.kt-title,.kt-price,.kt-inclab,.kt-stack,.kt-safe) { margin: 0; color: #f0f6fb; }
+.lf #comprar.dv-offer-ready .kt-card :is(.kt-now,.kt-was,.kt-safe span,.kt-stack li,.bf-kstock) { color: #e9f2f9; }
+.lf #comprar.dv-offer-ready .kt-card .kt-pills { min-height: 0; margin: 0; }
+.lf #comprar.dv-offer-ready .kt-card .kt-badge { position: static; transform: none; align-self: center; }
+.lf #comprar .kt-card .kt-cta:not(.dh-kit-pending) { background: #1c609d !important; border-color: #1c609d !important; color: #fff !important; box-shadow: none; }
+.lf #comprar .kt-card .kt-cta:not(.dh-kit-pending):hover { background: #174d7c !important; }
+.lf #comprar.dv-offer-ready .kt-card .kt-cta { margin: 0; }
+.lf #comprar.dv-offer-ready .kt-inc-lab { color: #edf5fb; }
+
+/* Dúvidas, garantia e relatos de resultados. */
+.lf #perguntas-frequentes { background: #eeece6 !important; }
+.lf #perguntas-frequentes > .lf-wrap { display: grid; grid-template-columns: minmax(0,.74fr) minmax(0,1.26fr); gap: 14px clamp(24px,5vw,65px); align-items: start; }
+.lf #perguntas-frequentes h2 { grid-column: 1; grid-row: 1; text-align: left; margin: 0; }
+.lf #perguntas-frequentes .list { grid-column: 2; grid-row: 1 / 4; display: grid; grid-template-columns: 1fr; gap: 7px; width: 100%; margin: 0; max-width: none; }
+.lf #perguntas-frequentes .q { border: 1px solid #dedbd4; border-radius: 7px; min-height: 0; }
+.lf #perguntas-frequentes .q > button { text-align: left; font: 750 14px/1.4 Manrope,Arial,sans-serif; }
+.lf #perguntas-frequentes .q .ar { color: #1c609d; background: transparent; }
+.lf #perguntas-frequentes .dh-faq-wpp { grid-column: 1; grid-row: 2; text-align: left; margin: 0; }
+.lf #perguntas-frequentes > .lf-wrap { grid-template-rows: auto auto 1fr; }
+
+.lf #garantia { background: #111923 !important; }
+.lf #garantia .box { padding: clamp(20px,4vw,54px); border: 1px solid #405a73; border-radius: 10px; background: linear-gradient(115deg,#265982,#163148 57%,#101d2a) !important; }
+.lf #garantia .box .content h3 { color: #fff; }
+.lf #garantia .box .content p { color: #f0f6fb; }
+.lf #garantia .lp-cta { background: #fff !important; border-color: #fff !important; color: #163b5b !important; }
+.lf #garantia .lp-cta:hover { background: #e1eef7 !important; }
+.lf #garantia .kt-safe span { color: #e4eef8; }
+
+.lf #resultados-clientes { background: #fff; }
+.lf #resultados-clientes .rt-head h2 { margin: 10px 0 12px; }
+.lf #resultados-clientes :is(.rt-stars,.rt-cstars) { color: #216caf; }
+.lf #resultados-clientes .rt-card { border: 1px solid #dedbd4; border-radius: 10px; box-shadow: none; }
+.lf #resultados-clientes .rt-card--ba .rt-body { background: #fff; }
+.lf #resultados-clientes .rt-body p { color: #465561; }
+.lf #resultados-clientes .rt-who { border-top: 1px solid #d6e3ef; }
+.lf #resultados-clientes .rt-photo img { object-fit: contain; }
+
+/* Produtos complementares e rodapé. */
+.lf #complete-o-seu-ritual { background: var(--dv-paper); }
+#complete-o-seu-ritual .dh27-products { gap: 20px; }
+#complete-o-seu-ritual .dh27-product { border-color: #d6e3ef; border-radius: 10px; }
+#complete-o-seu-ritual .dh27-product__copy h3 { color: #164f82; }
+#rodape-divehair.footer-custom-lp { background: #111923 !important; border-top: 1px solid #35495b; }
+#rodape-divehair .fcl-payments-wrap { border-top-color: #526373; }
+#rodape-divehair .fcl-title { font-weight: 800; }
+.lf #lfSticky { background: #ffffff; border-top: 1px solid #cfdeeb; }
+.lf #lfSticky .lf-sticky__btn { background: #1c609d !important; color: #fff !important; box-shadow: none; border-radius: 7px; }
+
+@media (max-width: 860px) {
+  .lf > :is(#ingredientes,#motivos,#comparativo,#lfJourney,#comprar,#perguntas-frequentes,#garantia,#resultados-clientes,#complete-o-seu-ritual)
+    > :is(.lf-wrap,.lf-ingredients-showcase__inner,.dh27-ritual__inner) { width: min(560px, calc(100% - 36px)); }
+  .lf #ingredientes .lf-ingredients-showcase__main { grid-template-columns: minmax(0,1fr); }
+  .lf #ingredientes .lf-ingredients-showcase__bottle { grid-row: 1; grid-column: 1; }
+  .lf #ingredientes .lf-ingredients-showcase__bottle img { aspect-ratio: 1.05; }
+  .lf #ingredientes .lf-ingredients-showcase__grid { grid-row: 2; }
+  .lf #comparativo > .lf-wrap, .lf #perguntas-frequentes > .lf-wrap { display: block; }
+  .lf #comparativo h2, .lf #perguntas-frequentes h2 { margin: 0 0 22px; }
+  .lf #comparativo > .lf-wrap > .lp-cta { margin: 20px auto 0; }
+  .lf #comparativo .lp-safe { justify-content: center; }
+  .lf #perguntas-frequentes .dh-faq-wpp { margin-top: 14px; }
+  #comprar.dv-offer-ready .dv-offer-layout { grid-template-columns: minmax(0,1fr); gap: 19px; }
+  #comprar .dv-offer-image .kt-img { min-height: 202px; padding: 14px; }
+  #comprar .dv-offer-image .kt-img > img { height: 200px; }
+  #comprar .dv-offer-image .dh-kit-six { width: min(86%,295px); }
+  #complete-o-seu-ritual .dh27-products { gap: 12px; }
+}
+
+
+/* Neutralize legacy layout rules within the redesigned sections. */
+.lf #perguntas-frequentes .list {
+  grid-template-rows: none;
+  grid-auto-flow: row;
+}
+.lf #perguntas-frequentes .bg { display: none; }
+.lf #comparativo .cmp-grid .cmp-cel--marca .cmp-ic--branco { background: #fff; color: #164f82; }
+.lf #comparativo .cmp-grid .cmp-cel--marca svg { stroke: currentColor !important; }
+.lf #comprar.dv-offer-ready .dv-offer-image .kt-img > img {
+  max-height: none;
+  max-width: 100%;
+}
+.lf #comprar.dv-offer-ready .dv-offer-image .dh-kit-six img {
+  max-height: none;
+  max-width: none;
+  width: 180%;
+  margin-left: -40%;
+}
+.lf #comprar.dv-offer-ready .kt-card .bf-kstock { background: #273a4b; border-color: #53677a; }
+.lf #garantia .lp-safe span, .lf #garantia .lp-safe span svg { color: #e4eef8 !important; }
+@media (max-width: 860px) {
+  .lf #resultados-clientes .rt-cards { display: flex !important; overflow-x: auto !important; gap: 14px; }
+  .lf #resultados-clientes .rt-card, .lf #resultados-clientes .rt-card--ba {
+    flex: 0 0 86%; width: auto !important; max-width: none !important; margin-bottom: 0;
+  }
+  .lf #resultados-clientes .rt-nav { display: flex !important; }
+}
+
+
+.lf #comprar.dv-offer-ready .kt-card .bf-kstock,
+.lf #comprar.dv-offer-ready .kt-card .bf-kstock b { color: #ffe19b !important; }
+.lf #comprar.dv-offer-ready .kt-card .bf-kstock .bf-bar { background: #ffffff28 !important; }
+.lf #comprar.dv-offer-ready .kt-card .bf-kstock .bf-bar span { background: #e2b95f !important; }
+.lf #comprar.dv-offer-ready .kt-card .kt-stack li b { color: #a7d3f0; }
+@media (min-width: 861px) {
+  .lf #garantia .box { min-height: 320px; }
+  .lf #garantia .box .bottle { height: 94%; bottom: 3%; }
+  .lf #garantia .box .content { max-width: 65%; padding: 30px 12px; }
+  .lf #perguntas-frequentes > .lf-wrap::after {
+    content: "";
+    grid-column: 1;
+    grid-row: 3;
+    display: block;
+    width: min(100%, 380px);
+    aspect-ratio: 1.25;
+    margin-top: 10px;
+    border-radius: 9px;
+    background:
+      url("img/frasco-recorte.webp") center / auto 93% no-repeat,
+      radial-gradient(ellipse at 50% 55%, #407aab, #173650 72%);
+  }
+}
+@media (min-width: 1000px) {
+  .lf #resultados-clientes .rt-nav { display: none; }
+}
+
+
+/* Refinamentos da revisão em conjunto: motivos, comparação, oferta e FAQ. */
+.lf #motivos { background: var(--dv-paper); }
+.lf #motivos .lf-rcarousel { width: 100%; margin: 0 auto; }
+.lf #motivos .lf-rtrack {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 1.65vw, 22px);
+  padding: 0;
+  overflow: visible;
+}
+.lf #motivos .lf-rcard {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: auto;
+  height: 100%;
+  border: 1px solid #dce5ed;
+  border-radius: 10px;
+  box-shadow: none;
+}
+.lf #motivos .lf-rimg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.18;
+  overflow: hidden;
+  border-radius: 0;
+}
+.lf #motivos .lf-rimg img { height: 100%; object-fit: cover; object-position: center 43%; }
+.lf #motivos .lf-rcard:nth-child(3) .lf-rimg img { object-position: center 29%; }
+.lf #motivos .lf-rcard:nth-child(4) .lf-rimg img { object-position: center 24%; }
+.lf #motivos .lf-rbody { width: 100%; text-align: left; padding: clamp(12px,1.5vw,21px); }
+.lf #motivos .lf-rbody h3 { margin: 0; color: #17364f; font-size: clamp(15px, 1.4vw, 19px); }
+.lf #motivos .lf-rbadge { margin-bottom: 9px; background: #eaf1f6; color: #245b88; }
+.lf #motivos .lf-rnav { display: none; }
+
+.lf #comparativo > .lf-wrap { display: block; max-width: 1000px; text-align: center; }
+.lf #comparativo h2 { margin: 0 auto clamp(20px,3vw,34px); text-align: center; }
+.lf #comparativo .cmp-grid { margin: 0 auto; background: #fff; }
+.lf #comparativo .cmp-grid .cmp-col-marca { color: #164f82 !important; background: #e3edf5 !important; }
+.lf #comparativo .cmp-grid .cmp-col-marca img { width: clamp(45px,6vw,74px); height: auto; margin-inline: auto; }
+.lf #comparativo .cmp-legenda { justify-content: center; margin: 13px auto 0; }
+.lf #comparativo > .lf-wrap > .lp-cta { margin: 21px auto 0; }
+.lf #comparativo .lp-safe { justify-content: center; margin: 8px auto 0; }
+
+.lf #comprar { color: var(--dv-ink); background: var(--dv-paper) !important; }
+.lf #comprar .kt-head-sec { padding: 0 0 clamp(18px, 3vw, 31px); }
+.lf #comprar .kt-head-sec h2 { color: var(--dv-ink); }
+.lf #comprar .kt-head-sec :is(.bf-clock,.kt-scarcity,.kt-scarcity b) { color: #465561 !important; }
+.lf #comprar .kt-scarcity .kt-alerta { color: #84621e; }
+.lf #comprar .kt-hint { color: #183b58; }
+#comprar.dv-offer-ready .dv-offer-layout { align-items: center; gap: clamp(20px,3.5vw,44px); }
+#comprar .dv-offer-visual {
+  overflow: hidden;
+  border: 1px solid #d0dee9;
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at 50% 27%, #f8fbfe, #e1ecf5 56%, #c5ddf0);
+}
+#comprar .dv-offer-image .kt-img {
+  position: relative; isolation: isolate; min-height: clamp(275px,34vw,440px);
+  padding: 23px;
+}
+#comprar .dv-offer-image .kt-img::after {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: auto 10% 8%; height: 16%; background: radial-gradient(ellipse,#26496b39,transparent 68%);
+}
+#comprar .dv-offer-image .kt-img > img { height: clamp(230px,28vw,355px); filter: drop-shadow(0 12px 12px #26496b26); }
+#comprar .dv-offer-image .dh-kit-six { filter: drop-shadow(0 12px 12px #26496b26); }
+#comprar .dv-offer-row {
+  gap: 9px; min-height: 64px; background: #fff; border-color: #d2dce4; color: #19344b;
+}
+#comprar .dv-offer-row:has(input:checked) {
+  background: #e9f2fa; border-color: #2367a0; box-shadow: inset 0 0 0 1px #2367a0;
+}
+#comprar .dv-offer-row input { accent-color: #2367a0; }
+#comprar .dv-offer-name small, #comprar .dv-offer-total s { color: #465561; }
+#comprar .dv-offer-name small:not(:last-child) {
+  display: inline-block; margin: 0 4px 3px 0; padding: 2px 5px;
+  border-radius: 3px; background: #edf4f9; color: #215375; font-weight: 750;
+}
+.lf #comprar.dv-offer-ready .kt-card {
+  background: #fff !important; border-color: #d2dce4 !important;
+  border-radius: 9px; padding: 12px; gap: 9px; color: #23384a;
+}
+.lf #comprar.dv-offer-ready .kt-card > :is(.kt-badge,.kt-title,.kt-img,.kt-price,.kt-pills) { display: none; }
+.lf #comprar.dv-offer-ready .kt-card > .kt-cta { min-height: 49px; }
+.lf #comprar.dv-offer-ready .kt-card :is(.kt-safe span,.kt-inclab,.kt-stack li,.kt-inc-lab) { color: #465561; }
+.lf #comprar.dv-offer-ready .kt-card .kt-stack li b { color: #174e7c; }
+.lf #comprar.dv-offer-ready .kt-card .bf-kstock,
+.lf #comprar.dv-offer-ready .kt-card .bf-kstock b { background: #f8f4eb; color: #674519 !important; }
+.lf #comprar.dv-offer-ready .kt-card .bf-kstock { margin: 0 !important; padding: 6px 8px; border: 1px solid #e7dfcb; border-radius: 4px; }
+.lf #comprar.dv-offer-ready .kt-card .bf-kstock .bf-bar { background: #e6deca !important; }
+
+.lf #perguntas-frequentes { background: #fff !important; }
+.lf #perguntas-frequentes > .lf-wrap { display: block; max-width: 1060px; }
+.lf #perguntas-frequentes > .lf-wrap::after { content: none; }
+.lf #perguntas-frequentes h2 { text-align: center; margin: 0 auto clamp(18px,3vw,34px); }
+.lf #perguntas-frequentes .list { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px 13px; align-items: start; }
+.lf #perguntas-frequentes .q { border-color: #dce5ed; background: #f9fbfc; }
+.lf #perguntas-frequentes .q.open { background: #edf5fb; border-color: #86b0d2; }
+.lf #perguntas-frequentes .q > button { min-height: 52px; padding: 10px 13px; }
+.lf #perguntas-frequentes .q .a p { padding-inline: 13px; }
+.lf #perguntas-frequentes .dh-faq-wpp { text-align: center; margin: 19px 0 0; color: #465561; }
+@media (max-width: 860px) {
+  .lf #motivos .lf-rtrack { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+  .lf #motivos .lf-rimg { aspect-ratio: 1.08; }
+  .lf #perguntas-frequentes .list { grid-template-columns: minmax(0,1fr); }
+  #comprar .dv-offer-image .kt-img { min-height: 192px; padding: 11px; }
+  #comprar .dv-offer-image .kt-img > img { height: 177px; }
+}
+
+/* Fotos de estudio da oferta */
+.lf #comprar .dv-offer-image .kt-img:has(> .dv-offer-photo) {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  aspect-ratio: 4 / 3;
+  background: #ead8ca;
+}
+.lf #comprar .dv-offer-image .kt-img:has(> .dv-offer-photo)::after { display: none; }
+.lf #comprar.dv-offer-ready .dv-offer-image .kt-img > .dv-offer-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  filter: none;
+}
+
+.lf #conheca-o-divehair .dh26-main:has(#lfMain[src$="/galeria-6-ativos-estudio.webp"]) {
+  background: #e8d7c9;
+}
+.lf #conheca-o-divehair #lfMain[src$="/galeria-6-ativos-estudio.webp"] {
+  object-fit: contain;
+}
